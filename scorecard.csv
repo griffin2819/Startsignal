@@ -117,34 +117,62 @@ season,week,signal,player_id,player,pts_base,next_pts,hit,pts_season,hit_base,ru
 2026,11,Usage fallers,00-0035640,DK Metcalf,9.74,12.6,0.0,9.450000000000001,0.0,v2
 2026,11,Usage fallers,00-0034383,Dalton Schultz,8.93,11.6,0.0,8.16,0.0,v2
 2026,11,Usage fallers,00-0040128,Tyler Warren,12.01,12.3,0.0,9.966666666666667,0.0,v2
-2026,12,Usage risers (more touches + targets),00-0041013,Emmett Johnson,10.66,,,,,
-2026,12,Usage risers (more touches + targets),00-0041496,Jonah Coleman,12.58,,,,,
-2026,12,Usage risers (more touches + targets),00-0035685,David Montgomery,9.1,,,,,
-2026,12,Usage risers (more touches + targets),00-0036646,Simi Fehoko,0.73,,,,,
-2026,12,Usage risers (more touches + targets),00-0040705,Chimere Dike,3.72,,,,,
-2026,12,Usage risers (more touches + targets),00-0041100,Josh Cameron,5.44,,,,,
-2026,12,Usage risers (more touches + targets),00-0037252,Greg Dulcich,6.62,,,,,
-2026,12,Usage risers (more touches + targets),00-0040187,Mitchell Evans,2.98,,,,,
-2026,12,Target-share risers,00-0036912,DeVonta Smith,17.25,,,,,
-2026,12,Target-share risers,00-0040705,Chimere Dike,3.72,,,,,
-2026,12,Target-share risers,00-0036646,Simi Fehoko,0.73,,,,,
-2026,12,Target-share risers,00-0039915,Ladd McConkey,8.6,,,,,
-2026,12,Target-share risers,00-0041042,Malachi Fields,7.0,,,,,
-2026,12,"Buy-low (heavy usage, low production)",00-0037228,Jaylen Warren,16.66,,,,,
-2026,12,"Buy-low (heavy usage, low production)",00-0040715,Cam Skattebo,13.94,,,,,
-2026,12,"Buy-low (heavy usage, low production)",00-0035685,David Montgomery,9.1,,,,,
-2026,12,"Buy-low (heavy usage, low production)",00-0035261,Tony Pollard,15.6,,,,,
-2026,12,"Buy-low (heavy usage, low production)",00-0036322,Justin Jefferson,13.95,,,,,
-2026,12,Sell-high (TD-driven production),00-0039139,Jahmyr Gibbs,28.16,,,,,
-2026,12,Sell-high (TD-driven production),00-0036555,Chuba Hubbard,20.09,,,,,
-2026,12,Sell-high (TD-driven production),00-0039361,Bucky Irving,17.68,,,,,
-2026,12,Sell-high (TD-driven production),00-0036275,D'Andre Swift,17.09,,,,,
-2026,12,Sell-high (TD-driven production),00-0036997,Javonte Williams,16.73,,,,,
-2026,12,Usage fallers,00-0033906,Alvin Kamara,11.26,,,,,
-2026,12,Usage fallers,00-0037256,Rachaad White,9.74,,,,,
-2026,12,Usage fallers,00-0040236,Kyle Monangai,14.82,,,,,
-2026,12,Usage fallers,00-0035640,DK Metcalf,10.37,,,,,
-2026,12,Usage fallers,00-0030279,Keenan Allen,10.24,,,,,
-2026,12,Usage fallers,00-0037740,Garrett Wilson,14.37,,,,,
-2026,12,Usage fallers,00-0037838,Isaiah Likely,17.39,,,,,
-2026,12,Usage fallers,00-0034351,Dallas Goedert,10.57,,,,,
+2026,12,Usage risers (more touches + targets),00-0041013,Emmett Johnson,10.66,6.0,0.0,12.70909090909091,0.0,v2
+2026,12,Usage risers (more touches + targets),00-0041496,Jonah Coleman,12.58,16.3,1.0,16.142857142857146,1.0,v2
+2026,12,Usage risers (more touches + targets),00-0035685,David Montgomery,9.1,7.9,0.0,9.685714285714285,0.0,v2
+2026,12,Usage risers (more touches + targets),00-0036646,Simi Fehoko,0.73,1.6,0.0,2.2600000000000002,1.0,v2
+2026,12,Usage risers (more touches + targets),00-0040705,Chimere Dike,3.72,,,5.0636363636363635,,v2
+2026,12,Usage risers (more touches + targets),00-0041100,Josh Cameron,5.44,3.5,0.0,6.109090909090909,0.0,v2
+2026,12,Usage risers (more touches + targets),00-0037252,Greg Dulcich,6.62,4.0,0.0,7.4,0.0,v2
+2026,12,Usage risers (more touches + targets),00-0040187,Mitchell Evans,2.98,4.7,0.0,4.827272727272727,1.0,v2
+2026,12,Target-share risers,00-0036912,DeVonta Smith,17.25,16.0,0.0,20.183333333333334,0.0,v2
+2026,12,Target-share risers,00-0040705,Chimere Dike,3.72,,,5.0636363636363635,,v2
+2026,12,Target-share risers,00-0036646,Simi Fehoko,0.73,1.6,0.0,2.2600000000000002,1.0,v2
+2026,12,Target-share risers,00-0039915,Ladd McConkey,8.6,17.200000000000003,1.0,9.7625,1.0,v2
+2026,12,Target-share risers,00-0041042,Malachi Fields,7.0,4.4,0.0,8.318181818181818,0.0,v2
+2026,12,"Buy-low (heavy usage, low production)",00-0037228,Jaylen Warren,16.66,11.700000000000001,0.0,14.581818181818182,0.0,v2
+2026,12,"Buy-low (heavy usage, low production)",00-0040715,Cam Skattebo,13.94,,,12.3,,v2
+2026,12,"Buy-low (heavy usage, low production)",00-0035685,David Montgomery,9.1,7.9,0.0,9.685714285714285,0.0,v2
+2026,12,"Buy-low (heavy usage, low production)",00-0035261,Tony Pollard,15.6,11.700000000000001,0.0,15.054545454545455,0.0,v2
+2026,12,"Buy-low (heavy usage, low production)",00-0036322,Justin Jefferson,13.95,40.900000000000006,1.0,14.070000000000002,1.0,v2
+2026,12,Sell-high (TD-driven production),00-0039139,Jahmyr Gibbs,28.16,23.5,1.0,29.94545454545455,1.0,v2
+2026,12,Sell-high (TD-driven production),00-0036555,Chuba Hubbard,20.09,13.200000000000001,1.0,22.8,1.0,v2
+2026,12,Sell-high (TD-driven production),00-0039361,Bucky Irving,17.68,20.8,0.0,18.89090909090909,0.0,v2
+2026,12,Sell-high (TD-driven production),00-0036275,D'Andre Swift,17.09,3.5,1.0,17.718181818181815,1.0,v2
+2026,12,Sell-high (TD-driven production),00-0036997,Javonte Williams,16.73,,,18.724999999999998,,v2
+2026,12,Usage fallers,00-0033906,Alvin Kamara,11.26,1.5,1.0,9.959999999999999,1.0,v2
+2026,12,Usage fallers,00-0037256,Rachaad White,9.74,0.0,1.0,8.05,1.0,v2
+2026,12,Usage fallers,00-0040236,Kyle Monangai,14.82,7.800000000000001,1.0,12.833333333333334,1.0,v2
+2026,12,Usage fallers,00-0035640,DK Metcalf,10.37,9.9,0.0,9.736363636363636,1.0,v2
+2026,12,Usage fallers,00-0030279,Keenan Allen,10.24,22.9,0.0,9.299999999999999,0.0,v2
+2026,12,Usage fallers,00-0037740,Garrett Wilson,14.37,,,13.41818181818182,,v2
+2026,12,Usage fallers,00-0037838,Isaiah Likely,17.39,18.7,0.0,15.0,0.0,v2
+2026,12,Usage fallers,00-0034351,Dallas Goedert,10.57,,,8.966666666666667,,v2
+2026,13,Usage risers (more touches + targets),00-0039738,Blake Corum,11.55,,,,,
+2026,13,Usage risers (more touches + targets),00-0037263,Tyler Allgeier,8.58,,,,,
+2026,13,Usage risers (more touches + targets),00-0035261,Tony Pollard,15.14,,,,,
+2026,13,Usage risers (more touches + targets),00-0036322,Justin Jefferson,13.92,,,,,
+2026,13,Usage risers (more touches + targets),00-0034960,Jakobi Meyers,9.45,,,,,
+2026,13,Usage risers (more touches + targets),00-0036900,Ja'Marr Chase,20.19,,,,,
+2026,13,Target-share risers,00-0036322,Justin Jefferson,13.92,,,,,
+2026,13,Target-share risers,00-0034960,Jakobi Meyers,9.45,,,,,
+2026,13,Target-share risers,00-0041042,Malachi Fields,6.75,,,,,
+2026,13,Target-share risers,00-0040663,Harold Fannin Jr.,11.84,,,,,
+2026,13,Target-share risers,00-0040522,Xavier Restrepo,2.53,,,,,
+2026,13,"Buy-low (heavy usage, low production)",00-0035261,Tony Pollard,15.14,,,,,
+2026,13,"Buy-low (heavy usage, low production)",00-0037228,Jaylen Warren,15.48,,,,,
+2026,13,"Buy-low (heavy usage, low production)",00-0036900,Ja'Marr Chase,20.19,,,,,
+2026,13,"Buy-low (heavy usage, low production)",00-0034960,Jakobi Meyers,9.45,,,,,
+2026,13,Sell-high (TD-driven production),00-0039139,Jahmyr Gibbs,28.12,,,,,
+2026,13,Sell-high (TD-driven production),00-0039919,Rome Odunze,9.73,,,,,
+2026,13,Sell-high (TD-driven production),00-0036875,Rhamondre Stevenson,11.52,,,,,
+2026,13,Sell-high (TD-driven production),00-0036912,DeVonta Smith,15.62,,,,,
+2026,13,Sell-high (TD-driven production),00-0036555,Chuba Hubbard,20.68,,,,,
+2026,13,Usage fallers,00-0033906,Alvin Kamara,10.81,,,,,
+2026,13,Usage fallers,00-0037840,Kyren Williams,16.43,,,,,
+2026,13,Usage fallers,00-0037256,Rachaad White,8.66,,,,,
+2026,13,Usage fallers,00-0039739,Roman Wilson,8.68,,,,,
+2026,13,Usage fallers,00-0041489,Germie Bernard,8.64,,,,,
+2026,13,Usage fallers,00-0039337,Malik Nabers,15.57,,,,,
+2026,13,Usage fallers,00-0037744,Trey McBride,16.94,,,,,
+2026,13,Usage fallers,00-0038996,Tucker Kraft,9.33,,,,,
