@@ -2,7 +2,7 @@
 _Compares the last 2 games to each player's earlier baseline. Data: nflverse (CC-BY 4.0)._
 
 ## Usage risers (more touches + targets)
-- **Blake Corum** (RB, LA): +15.6 opps/g; 20.8 PPR/g vs 11.6 before. Carries + targets up from 12 to 28 per game. Snap share 33% to 78%. Next: vs SF (#27 defense vs RB).
+- **Blake Corum** (RB, LA): +15.6 opps/g; 20.8 PPR/g vs 11.6 before. Carries + targets up from 12 to 28 per game. Snap share 33% to 78%. Next: vs SF (#26 defense vs RB).
 - **Tyler Allgeier** (RB, ARI): +15.0 opps/g; 19.2 PPR/g vs 8.6 before. Carries + targets up from 12 to 26 per game. Snap share 56% to 78%. Next: week 15, vs NYJ (#9 defense vs RB).
 - **Tony Pollard** (RB, TEN): +12.6 opps/g; 13.0 PPR/g vs 15.1 before. Carries + targets up from 19 to 32 per game. Snap share 65% to 94%. Next: vs DET (#17 defense vs RB).
 - **Justin Jefferson** (WR, MIN): +7.7 opps/g; 28.2 PPR/g vs 13.9 before. Targets up from 8 to 16 per game. Snap share 84% to 90%. **Practice: limited (Not injury related - resting player).** Next: vs NE (#4 defense vs WR).
@@ -31,10 +31,10 @@ _Compares the last 2 games to each player's earlier baseline. Data: nflverse (CC
 
 ## Usage fallers
 - **Alvin Kamara** (RB, NO): -7.7 opps/g; 1.9 PPR/g vs 10.8 before. Carries + targets down from 10 to 2 per game. Snap share 33% to 14%. Next: vs CAR (#1 defense vs RB).
-- **Kyren Williams** (RB, LA): -7.5 opps/g; 9.5 PPR/g vs 16.4 before. Carries + targets down from 19 to 12 per game. Snap share 65% to 53%. **Practice: limited (Toe).** Next: vs SF (#27 defense vs RB).
+- **Kyren Williams** (RB, LA): -7.5 opps/g; 9.5 PPR/g vs 16.4 before. Carries + targets down from 19 to 12 per game. Snap share 65% to 53%. **Practice: limited (Toe).** Next: vs SF (#26 defense vs RB).
 - **Rachaad White** (RB, WAS): -6.8 opps/g; 1.3 PPR/g vs 8.7 before. Carries + targets down from 10 to 3 per game. Snap share 49% to 18%. Next: vs HOU (#21 defense vs RB).
+- **Jaxon Smith-Njigba** (WR, SEA): -5.7 opps/g; 16.0 PPR/g vs 26.3 before. Targets down from 11 to 6 per game. Snap share 83% to 80%. Next: vs NYG (#18 defense vs WR).
 - **Roman Wilson** (WR, PIT): -4.2 opps/g; 4.4 PPR/g vs 8.7 before. Targets down from 5 to 1 per game. Snap share 51% to 8%. Next: vs JAX (#5 defense vs WR).
 - **Germie Bernard** (WR, PIT): -3.8 opps/g; 4.1 PPR/g vs 8.6 before. Targets down from 6 to 2 per game. Snap share 77% to 74%. Next: vs JAX (#5 defense vs WR).
-- **Malik Nabers** (WR, NYG): -3.7 opps/g; 8.2 PPR/g vs 15.6 before. Targets down from 10 to 6 per game. Snap share 76% to 72%. **Questionable (Heel).** Next: vs SEA (#31 defense vs WR).
 - **Trey McBride** (TE, ARI): -3.9 opps/g; 16.1 PPR/g vs 16.9 before. Targets down from 10 to 6 per game. Snap share 89% to 90%. Next: week 15, vs NYJ (#11 defense vs TE).
 - **Tucker Kraft** (TE, GB): -2.5 opps/g; 3.6 PPR/g vs 9.3 before. Targets down from 6 to 4 per game. Snap share 84% to 98%. Next: vs BUF (#15 defense vs TE).

@@ -139,7 +139,7 @@ season,week,signal,player_id,player,pts_base,next_pts,hit,pts_season,hit_base,ru
 2026,12,Sell-high (TD-driven production),00-0036555,Chuba Hubbard,20.09,13.200000000000001,1.0,22.8,1.0,v2
 2026,12,Sell-high (TD-driven production),00-0039361,Bucky Irving,17.68,20.8,0.0,18.89090909090909,0.0,v2
 2026,12,Sell-high (TD-driven production),00-0036275,D'Andre Swift,17.09,3.5,1.0,17.718181818181815,1.0,v2
-2026,12,Sell-high (TD-driven production),00-0036997,Javonte Williams,16.73,,,18.724999999999998,,v2
+2026,12,Sell-high (TD-driven production),00-0036997,Javonte Williams,16.73,7.6000000000000005,1.0,18.724999999999998,1.0,v2
 2026,12,Usage fallers,00-0033906,Alvin Kamara,11.26,1.5,1.0,9.959999999999999,1.0,v2
 2026,12,Usage fallers,00-0037256,Rachaad White,9.74,0.0,1.0,8.05,1.0,v2
 2026,12,Usage fallers,00-0040236,Kyle Monangai,14.82,7.800000000000001,1.0,12.833333333333334,1.0,v2
@@ -171,8 +171,8 @@ season,week,signal,player_id,player,pts_base,next_pts,hit,pts_season,hit_base,ru
 2026,13,Usage fallers,00-0033906,Alvin Kamara,10.81,,,,,
 2026,13,Usage fallers,00-0037840,Kyren Williams,16.43,,,,,
 2026,13,Usage fallers,00-0037256,Rachaad White,8.66,,,,,
+2026,13,Usage fallers,00-0038543,Jaxon Smith-Njigba,26.32,,,,,
 2026,13,Usage fallers,00-0039739,Roman Wilson,8.68,,,,,
 2026,13,Usage fallers,00-0041489,Germie Bernard,8.64,,,,,
-2026,13,Usage fallers,00-0039337,Malik Nabers,15.57,,,,,
 2026,13,Usage fallers,00-0037744,Trey McBride,16.94,,,,,
 2026,13,Usage fallers,00-0038996,Tucker Kraft,9.33,,,,,
