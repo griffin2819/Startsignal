@@ -5,14 +5,14 @@ _Compares the last 2 games to each player's earlier baseline. Data: nflverse (CC
 - **Tony Pollard** (RB, TEN): +11.1 opps/g; 18.2 PPR/g vs 15.1 before. Carries + targets up from 20 to 31 per game. Snap share 67% to 92%. Next: vs IND (#12 defense vs RB).
 - **Raheim Sanders** (RB, CLE): +10.5 opps/g; 12.0 PPR/g vs 3.8 before. Carries + targets up from 4 to 14 per game. Snap share 27% to 29%. Next: vs NYG (#21 defense vs RB).
 - **Kaytron Allen** (RB, MIA): +9.0 opps/g; 5.3 PPR/g vs 1.3 before. Carries + targets up from 2 to 11 per game. Snap share 6% to 34%. Next: vs GB (#5 defense vs RB).
-- **Jakobi Meyers** (WR, JAX): +7.8 opps/g; 20.6 PPR/g vs 9.7 before. Targets up from 6 to 14 per game. Snap share 77% to 92%. Next: vs HOU (#19 defense vs WR).
+- **Jakobi Meyers** (WR, JAX): +7.8 opps/g; 20.6 PPR/g vs 9.7 before. Targets up from 6 to 14 per game. Snap share 77% to 85%. Next: vs HOU (#19 defense vs WR).
 - **Justin Jefferson** (WR, MIN): +7.7 opps/g; 28.1 PPR/g vs 14.1 before. Targets up from 9 to 16 per game. Snap share 84% to 90%. Next: vs DET (#11 defense vs WR).
 - **Ja'Marr Chase** (WR, CIN): +6.3 opps/g; 22.1 PPR/g vs 18.6 before. Targets up from 9 to 16 per game. Snap share 84% to 88%. Next: vs CAR (#5 defense vs WR).
 - **Isaiah Likely** (TE, NYG): +3.8 opps/g; 19.1 PPR/g vs 15.0 before. Targets up from 8 to 12 per game. Snap share 77% to 80%. Next: vs CLE (#13 defense vs TE).
 - **Travis Kelce** (TE, KC): +2.6 opps/g; 14.7 PPR/g vs 12.8 before. Targets up from 6 to 8 per game. Snap share 72% to 89%. Next: vs NE (#28 defense vs TE).
 
 ## Target-share risers
-- **Jakobi Meyers** (WR, JAX): +25.2% target share; 20.6 PPR/g vs 9.7 before. Target share up from 18% to 43%. Snap share 77% to 92%. Next: vs HOU (#19 defense vs WR).
+- **Jakobi Meyers** (WR, JAX): +25.2% target share; 20.6 PPR/g vs 9.7 before. Target share up from 18% to 43%. Snap share 77% to 85%. Next: vs HOU (#19 defense vs WR).
 - **Xavier Restrepo** (WR, TEN): +16.1% target share; 8.9 PPR/g vs 2.3 before. Target share up from 4% to 20%. Snap share 16% to 59%. Next: vs IND (#20 defense vs WR).
 - **Harold Fannin Jr.** (TE, CLE): +14.6% target share; 13.8 PPR/g vs 11.8 before. Target share up from 19% to 33%. Snap share 86% to 83%. Next: vs NYG (#19 defense vs TE).
 - **Ladd McConkey** (WR, LAC): +13.2% target share; 17.6 PPR/g vs 9.8 before. Target share up from 17% to 31%. Snap share 59% to 78%. Next: vs SF (#14 defense vs WR).
@@ -21,7 +21,7 @@ _Compares the last 2 games to each player's earlier baseline. Data: nflverse (CC
 ## Buy-low (heavy usage, low production)
 - **Tony Pollard** (RB, TEN): -6.2 pts/g vs usage; 18.2 PPR/g vs 15.1 before. Getting 31 carries + targets a game but scoring about 6 PPR points a game less than that usage usually brings. Snap share 67% to 92%. Next: vs IND (#12 defense vs RB).
 - **Bucky Irving** (RB, TB): -6.0 pts/g vs usage; 15.3 PPR/g vs 18.9 before. Getting 27 carries + targets a game but scoring about 6 PPR points a game less than that usage usually brings. Snap share 64% to 77%. Next: vs NO (#2 defense vs RB).
-- **Jaylen Warren** (RB, PIT): -4.8 pts/g vs usage; 10.6 PPR/g vs 14.6 before. Getting 20 carries + targets a game but scoring about 5 PPR points a game less than that usage usually brings. Snap share 68% to 79%. Next: vs BAL (#22 defense vs RB).
+- **Jaylen Warren** (RB, PIT): -4.8 pts/g vs usage; 10.6 PPR/g vs 14.6 before. Getting 20 carries + targets a game but scoring about 5 PPR points a game less than that usage usually brings. Snap share 68% to 66%. Next: vs BAL (#22 defense vs RB).
 - **Ja'Marr Chase** (WR, CIN): -4.3 pts/g vs usage; 22.1 PPR/g vs 18.6 before. Getting 16 targets a game but scoring about 4 PPR points a game less than that usage usually brings. Snap share 84% to 88%. Next: vs CAR (#5 defense vs WR).
 - **Rhamondre Stevenson** (RB, NE): -4.2 pts/g vs usage; 11.6 PPR/g vs 14.3 before. Getting 20 carries + targets a game but scoring about 4 PPR points a game less than that usage usually brings. Snap share 63% to 80%. Next: vs KC (#26 defense vs RB).
 
