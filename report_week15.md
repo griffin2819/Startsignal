@@ -29,7 +29,7 @@ _Compares the last 2 games to each player's earlier baseline. Data: nflverse (CC
 - **Tetairoa McMillan** (WR, CAR): +15.8 pts/g vs usage; 26.1 PPR/g vs 15.5 before. Scoring about 16 PPR points a game more than that usage usually brings, with 3 touchdowns in the last 2 games. Snap share 83% to 80%. Next: vs PIT (#24 defense vs WR).
 - **Jaxon Smith-Njigba** (WR, SEA): +15.2 pts/g vs usage; 29.8 PPR/g vs 24.6 before. Scoring about 15 PPR points a game more than that usage usually brings, with 4 touchdowns in the last 2 games. Snap share 83% to 78%. Next: vs LA (#28 defense vs WR).
 - **Chuba Hubbard** (RB, CAR): +10.3 pts/g vs usage; 32.8 PPR/g vs 22.0 before. Scoring about 10 PPR points a game more than that usage usually brings, with 5 touchdowns in the last 2 games. Usage is also up (23 to 28 per game), so the role looks real, but the touchdown pace won't hold. Snap share 82% to 74%. Next: vs PIT (#15 defense vs RB).
-- **DJ Moore** (WR, BUF): +10.1 pts/g vs usage; 24.6 PPR/g vs 11.3 before. Scoring about 10 PPR points a game more than that usage usually brings, with 3 touchdowns in the last 2 games. Snap share 60% to 65%. **Practice: limited (Knee).** Next: vs DEN (#30 defense vs WR).
+- **DJ Moore** (WR, BUF): +10.1 pts/g vs usage; 24.6 PPR/g vs 11.3 before. Scoring about 10 PPR points a game more than that usage usually brings, with 3 touchdowns in the last 2 games. Snap share 60% to 65%. Next: vs DEN (#30 defense vs WR).
 - **Khalil Shakir** (WR, BUF): +9.5 pts/g vs usage; 23.1 PPR/g vs 10.4 before. Scoring about 9 PPR points a game more than that usage usually brings, with 2 touchdowns in the last 2 games. Snap share 65% to 68%. Next: vs DEN (#30 defense vs WR).
 
 ## Usage fallers
