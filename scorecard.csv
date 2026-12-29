@@ -231,14 +231,14 @@ season,week,signal,player_id,player,pts_base,next_pts,hit,pts_season,hit_base,ru
 2026,15,Sell-high (TD-driven production),00-0037261,Khalil Shakir,10.44,23.3,0.0,12.257142857142856,0.0,v2
 2026,15,Usage fallers,00-0037840,Kyren Williams,15.28,10.600000000000001,1.0,14.335714285714285,1.0,v2
 2026,15,Usage fallers,00-0041013,Emmett Johnson,12.15,5.300000000000001,1.0,10.578571428571431,1.0,v2
-2026,15,Usage fallers,00-0035250,Devin Singletary,6.2,,,5.1909090909090905,,v2
+2026,15,Usage fallers,00-0035250,Devin Singletary,6.2,1.0,1.0,5.1909090909090905,1.0,v2
 2026,15,Usage fallers,00-0036912,DeVonta Smith,19.59,7.4,1.0,17.444444444444443,1.0,v2
 2026,15,Usage fallers,00-0039424,Devaughn Vele,10.93,3.6,1.0,9.807142857142855,1.0,v2
 2026,15,Usage fallers,00-0041523,Caleb Douglas,10.51,26.0,0.0,10.054545454545455,0.0,v2
 2026,15,Usage fallers,00-0038935,Brenton Strange,8.72,7.5,1.0,7.684615384615385,1.0,v2
 2026,16,Usage risers (more touches + targets),00-0038951,Sean Tucker,3.04,,,,,
+2026,16,Usage risers (more touches + targets),00-0039384,Tyrone Tracy Jr.,4.26,,,,,
 2026,16,Usage risers (more touches + targets),00-0039794,Braelon Allen,10.52,,,,,
-2026,16,Usage risers (more touches + targets),00-0034975,Justice Hill,8.84,,,,,
 2026,16,Usage risers (more touches + targets),00-0040522,Xavier Restrepo,4.52,,,,,
 2026,16,Usage risers (more touches + targets),00-0040590,Konata Mumpfield,5.93,,,,,
 2026,16,Usage risers (more touches + targets),00-0039816,Anthony Gould,3.27,,,,,
